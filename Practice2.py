@@ -45,7 +45,22 @@ while True:
     else:
         break
 
-
 print(receipt_lines, end="")
 print(f"Total: ${total:>.2f}")
 
+
+Problem 7:
+diameter = float(input("Enter diameter: "))
+
+if diameter > 10:
+    tensile_strength = float(input("Enter tensile strength: "))
+    if tensile_strength >= 800:
+        print("High-Strength Bolt")
+    else:
+        print("Standard Bolt")
+else:
+    tolerance = float(input("Enter tolerance: "))
+    if tolerance <= 0.01:
+        print("Precision Bolt")
+    else:
+        print("General-Purpose Bolt")
