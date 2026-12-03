@@ -1,0 +1,58 @@
+Local: Names defined inside the current function. They exist only while that function runs.
+Enclosing: Names in the outer function when functions are nested. Inner functions can read them (closures).
+Global: Names defined at the top level of a module. Accessible throughout the file.
+Built-in: Names Python provides by default, like len, print, and range.
+
+
+# Global variable
+global_factor = 1.5
+
+def calculate_torque(force, radius):
+    # Local Variable
+    pi = 3.1415
+
+    def adjust_torque():
+        # Enclosing variable
+        adjustment_factor = 8.9
+        return torque * adjustment_factor * global_factor
+
+    torque = force * radius * pi
+
+    adjusted_torque = adjust_torque()
+    return adjusted_torque
+
+print("The torque calculation uses the built-in function print'.")
+
+force = float(input("Enter the applied force in Newtons (N): "))
+radius = float(input("Enter the radius in meters (m): "))
+
+result = calculate_torque(force, radius)
+
+print(f"The adjusted torque is {result:.2f} N*m")
+
+
+
+GLOBAL:
+# Global variable
+safety_factor = 1.5
+
+def calculate_torque(force, radius):
+    global safety_factor
+    torque = force * radius * safety_factor
+    return torque
+
+def calculate_stress(load, area):
+    global safety_factor
+    stress = (load/area) * safety_factor
+    return stress
+
+force = 100
+radius = 0.2
+load = 500
+area = 50
+
+torque = calculate_torque(force, radius)
+stress = calculate_stress(load, area)
+
+print(f"Torque: {torque} N*m")
+print(f"Stress: {stress} MPa")
