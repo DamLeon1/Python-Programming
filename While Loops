@@ -1,4 +1,14 @@
 While loop = execute some code WHILE some condition remains true
+Standard Use:
+While condition:
+   Block of statements to execute as long as the condition is True
+   Optional: Update condition to eventually exit the loop
+
+Break/Continue:
+break: used to exit the loop completely, regardless of whether the loop condition is true or not
+Once break is encountered, the loop stops, and the program continues with the code following the loop
+
+continue: skips the rest of the code inside the loop for the current iteration and goes back to the loop condition to continue with the next iteration
 
 
 #name = input("Enter your name: ")
