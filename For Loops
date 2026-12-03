@@ -1,6 +1,10 @@
 for loops = execute a block of code a fixed number of times. You can iterate over a range, string, sequence, etc.
-range(begin, end, step)
+range(start, stop, step)
 
+Standard Form:
+ # for variable in iterable:
+    # statement 1
+    # statement 2 ...
 
 Example:
 for x in range(1, 21):
@@ -8,3 +12,31 @@ for x in range(1, 21):
         break
     else:
         print(x)
+
+# Example 1: Iteratitng over a list
+materials = ['Steel', 'Aluminum', 'Copper']
+
+for x in materials:
+    print("Materials: ", x)
+
+
+# Example 2: Simple range (Default start and step)
+for i in range(5):
+    print(i)
+
+
+# Example 3: Specifying start and stop
+for i in range(1,6):
+    print(i)
+
+
+# Example 4: Specifying step size
+for i in range(0, 10, 2):
+    print(i)
+
+
+# Example 5: Reverse range
+name = 'python'
+
+for char in name:
+    print(char)
