@@ -1,0 +1,56 @@
+Arguments are the inputs you give to a function
+Return types are the outputs you get from a function
+
+STANDARD USE:
+def function_name(parameters):
+   # Code block
+   return result
+
+Example:
+def calculate_rectangle_area(length, width):
+    area = length * width
+    return area
+
+l = 5
+w = 3
+area = calculate_rectangle_area(l, w)
+print(f"The area of the triangle is {area} sqaure meters")
+
+
+# ARBITRARY POSITIONAL ARGUMENTS (Arbitrary Positional Arguments)
+def function_name(*args):
+   # process args as a tuple
+   for arg in args:
+       # Perform operations with each argument
+       print(arg)
+
+function_name(arg1, arg2, ...)
+
+Example:
+def calculate_total_load(*loads):
+    total_load = sum(loads)
+    print(f"Total Load Applied: {total_load} N")
+
+calculate_total_load(500, 1000, 200)
+calculate_total_load(300, 400, 150, 600)
+
+
+# ARBITRARY KEYWORD ARGUMENTS (Arbitrary keyword arguments)
+def function_name(**kwargs):
+   # Process Kwargs as a dictionary
+   for key, value in kwargs.items():
+       # Perform operations with each key-value pair
+       print(f"{key}: {value}")
+
+# Example usage
+function_name(key1=value1, key2=value2, ...)
+
+Example:
+def display_component_properties(**kwargs):
+    print("Component Properties: ")
+    for key, value in kwargs.items():
+        print(f"{key}: {value}")
+
+display_component_properties(name="Gear", mateirial="Steel", diameter="200 mm", weight="15 kg")
+
+display_component_properties(name="Shaft", length="1.5 m", diameter="50 mm", material="Aluminum")
