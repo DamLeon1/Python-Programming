@@ -3,6 +3,9 @@ or = at leat one condition must be true
 and = both conditions must be true
 not = inverts the condition (not False, not True)
 not is evaluated first, then and, and finally or 
+is = objects are the same (checks the memory location to see if they are the same)
+is not = objects are different
+
 
 Example:
 temp = 40
@@ -15,7 +18,6 @@ else:
 
 temp = 20
 is_sunny = False
-
 
 if temp >= 28 and is_sunny:
     print("It is Hot outside")
@@ -36,4 +38,28 @@ elif 28 > temp > 0 and not is_sunny:
     print("It is warm outside")
     print("It is cloudy")
 
+
+Examples:
+# Fixed Variables
+x = 10
+y = 10
+z = [1, 2, 3]
+w = [1, 2, 3]
+
+
+# Demonstrating identity operators
+print("Value of x: ", x)
+print("Value of x: ", y)
+print("Value of x: ", z)
+print("Value of x: ", w)
+
+
+# 'is' operator
+print("\nIs x the same object as y?:", x is y) # True
+print("Is z the same object as w?:", z is w) # False
+
+
+# 'is not" operator
+print("\nIs x not the same object as y?:", x is not y) # False
+print("Is z not the same object as w?:", z is not w) # True
 
