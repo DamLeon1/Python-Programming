@@ -1,6 +1,9 @@
 Nested Loops = A loop within another loop (outer, inner)
-outer loop:
-   inner loop
+Standard Use:
+for outer_variable in outer_range:
+   for inner_variable in inner_range:
+       Code to execute
+
 
 Example:
 rows = int(input("Enter the # of rows: "))
