@@ -1,0 +1,50 @@
+Python Modules: A module in python is simply a file that contains code. It includes functions, variables, classes, and runnable code
+Types of python modules:
+Built-in modules: Pre-installed with python, such as math, random, and os
+User-defined modules: Modules you create yourself to organize your code
+Third-party modules: Modules created by others, which can be installed using pip, such as numpy, pandas, and matplotlib
+
+
+# 1. Import the entire math module
+import math
+radius = 5
+area = math.pi * (radius ** 2)
+print(f"Area using full import: {area:.2f}")
+
+
+# 2. Import specific functions from the math module
+from math import pi, sqrt
+circumference = 2 * pi * radius
+print(f"Circumference using specific imports: {circumference:.2f}")
+
+
+# 3. Import the math module with an alias
+import math as m
+print("Square root is:”, m.sqrt(36))
+diameter = 2 * radius
+print(f"Diameter calculated using alias: {diameter}")
+
+
+# 4. Import all functions from the math module (not recommended for larger modules)
+from math import *
+volume = (4/3) * pi * (radius ** 3)
+print(f"Volume using wildcard import: {volume:.2f}")
+
+
+USER-DEFINED MODULE: If wanting to use a file in a different file import that files name  
+# mymath.py
+PI = 3.14159
+
+def square(n):
+    return n * n
+
+def circle_area(r):
+    return PI * square(r)
+
+
+# main.py
+import mymath
+
+print(mymath.square(4))        # 16
+print(mymath.circle_area(2))   # 12.56636
+print(mymath.PI)               # 3.14159
