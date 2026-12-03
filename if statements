@@ -4,6 +4,43 @@ elif statements are used to check multiple conditions. If the first condition is
 Order of if-elif-else statements is important. The first condition that evaluates to true will be executed, and the rest will be ignored.
 double equals sign (==) is used to compare two values for equality. A single equals sign (=) is used to assign a value to a variable.
 
+Standard Use:
+if condition:
+    Code to execute if condition is True
+
+
+If-Else Use:
+if condition:
+    Code to execute if condition is True
+else:
+    Code to execute if condition is False
+
+
+Multiple If-Else Conditions:
+if condition 1:
+    Code to execute if condition 1 is True
+elif condition 2:
+    Code to execute if condition 2 is True
+else:
+    Code to execute if all conditions are false
+
+
+Nested If-Else Conditions:
+if condition 1:
+    Code block executed if condition 1 is True
+    if condition 2:
+        Code block executed if condition 2 is True (inside condition 1 block)
+        Additional code can go here
+    else:
+        Code block executed if condition 2 is False
+else:
+    Code block executed if condition 1 is False
+    if condition 3:
+        Code block to be executed if condition 3 is True (inside condition 1 else block)
+    else:
+        Code block executed if condition 3 is False
+
+
 Example:
 age = int(input("Enter your age: "))
 
